@@ -6,3 +6,8 @@
 /.react-router/
 /build/
 .vercel/
+
+
+
+# idek how to do it tho
+react-router.config.ts
